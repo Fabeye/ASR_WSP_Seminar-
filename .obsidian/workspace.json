@@ -1,0 +1,262 @@
+{
+  "main": {
+    "id": "0ce65a72675f0143",
+    "type": "split",
+    "children": [
+      {
+        "id": "0326996c8fd31ae0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "12912d2add8a5b9d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Weight-Space Programming — MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Weight-Space Programming — MOC"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "98d326569b40e6e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f1884dad7175701",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "708352efd8f86cd2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a5e994c1efa84bba",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7b7b3d435272ce9a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 259.5
+  },
+  "right": {
+    "id": "840e99638d41dd22",
+    "type": "split",
+    "children": [
+      {
+        "id": "319db8b7414cbbdb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8cfd7a20916972e9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Weight-Space Programming — MOC.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "dae1bcdadaf41d95",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Weight-Space Programming — MOC.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "30e1519078a37203",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2cd46be267b39def",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9b16e9a294bce65c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Weight-Space Programming — MOC.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "7a6966f9160e0f1b",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1796637308930-5wb2fs0",
+                      "conversationId": "conv-1796637323296-lo6mu7krp"
+                    }
+                  ],
+                  "activeTabId": "tab-1796637308930-5wb2fs0",
+                  "expandedTitleTabIds": [
+                    "tab-1796637308930-5wb2fs0"
+                  ]
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          },
+          {
+            "id": "71fa34a3fbad140d",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 532.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "realclaudian:Open Claudian": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "71fa34a3fbad140d",
+  "lastOpenFiles": [
+    "Planning/sedcAPTpW",
+    "Planning/sedBJwFJh",
+    "Planning/Research Backlog.md",
+    "Planning/Seminar Outline.md",
+    "Planning/Seminar Outline.md.tmp.750066.a5a00131e137",
+    "Experiments/Practical Experiments.md",
+    "Experiments/Practical Experiments.md.tmp.750066.670a224d14dd",
+    "AudioWSP/AudioWSP — Critical Analysis.md",
+    "AudioWSP/AudioWSP — Critical Analysis.md.tmp.750066.71f007701811",
+    "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md",
+    "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md.tmp.750066.0108c55f1299",
+    "Math/sedyv9TzW",
+    "AudioWSP/AudioWSP — Weight Surgery.md",
+    "AudioWSP/AudioWSP — Weight Surgery.md.tmp.750066.72815c9516f6",
+    "AudioWSP/AudioWSP — Main Paper.md",
+    "AudioWSP/AudioWSP — Main Paper.md.tmp.750066.14b9ce1d6ae2",
+    "Math/Generalized Eigenvalue Decomposition.md",
+    "Math/Generalized Eigenvalue Decomposition.md.tmp.750066.fb521685ca7c",
+    "Math/Least Squares and Constrained Optimization.md",
+    "Math/Orthogonal Projections and Subspaces.md",
+    "Math/Orthogonal Projections and Subspaces.md.tmp.750066.d89f86a05cbe",
+    "Math/PCA and SVD.md",
+    "WSP Foundations/Research Questions.md",
+    "WSP Foundations/WSP Replications and Limitations.md",
+    "WSP Foundations/Sparks of Weight-Space Programming.md",
+    "README.md",
+    "Planning/Seminar Preparation Tracker.md",
+    "Planning/Reading Queue.md",
+    "Weight-Space Programming — MOC.md",
+    "Templates/Concept Note Template.md",
+    "Templates/Paper Note Template.md",
+    "Untitled.md"
+  ]
+}
