@@ -21,6 +21,7 @@ fallback_date: 2026-12-22
 
 ## 🧪 WSP: origin and why it works
 - [[Sparks of Weight-Space Programming]]: P0, первичная работа
+- [[Historical Foundations of Weight-Space Programming]]: P0-минимум ≤ 30 min; Software 2.0, FWP, Tracr; кто пишет веса
 - [[WSP Replications and Limitations]]: P0 (Turing replication) + P1 (generalization, critique)
 - [[Research Questions]] (alias: *Why Can LLMs Program Weights?*): 10 центральных вопросов
 

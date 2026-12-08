@@ -1,6 +1,7 @@
 ---
 type: paper
 title: Sparks of Weight-Space Programming
+authors: [Rikiya Takehi, Jayden Teoh, Alex Zhang, Omar Khattab]
 source_type: primary
 priority: P0
 status: not-started
@@ -21,12 +22,14 @@ tags: [wsp, paper]
 > - **Goal of reading:** понять, что именно авторы называют WSP, и отделить продемонстрированное от интерпретации.
 > - **Достаточное понимание:** см. [[Reading Queue#WSP origin]]
 > - **Не нужно:** разбирать каждый эксперимент и воспроизводить код.
+> - **Logs:** https://github.com/RikiyaT/lm_understand-logs. Полные логи всех экспериментов по словам авторов; я их не открывал. Пригодятся как evidence для [[Research Questions#Q3 — Understanding vs recognition|Q3]].
 
-> [!question] Проверить
-> AudioWSP ссылается на WSP как *[Takehi et al., 2026]*. Это ссылка на эту работу? Если да, впиши авторов в frontmatter.
+> [!check] Проверено 8 Dec 2026
+> *[Takehi et al., 2026]* в AudioWSP ведёт именно на эту работу. Авторы: Takehi, Teoh, Zhang, Khattab (MIT CSAIL), записаны во frontmatter.
 
 ## Prerequisites
 - Нет. Читать первым.
+- Исторический контекст из введения статьи (optimization / custom networks / compilers): [[Historical Foundations of Weight-Space Programming]], ≤ 30 min, можно читать сразу после Sparks.
 
 ## Research question
 <!-- Одной фразой: что авторы хотят показать? -->
@@ -89,6 +92,8 @@ tags: [wsp, paper]
 - Репликация и проверка → [[WSP Replications and Limitations]]
 - Применение к аудио → [[AudioWSP — Main Paper]]
 - Classical model editing (ROME) → [[Research Backlog]] / P2 в [[Reading Queue]]
+- Исторические предшественники: введение («Today, weights are written by…») и *Response to Comments* (fast weight programmers) → [[Historical Foundations of Weight-Space Programming]]
+- Exp. 3: метод *"presented by Elhage et al."*, который Astra нашла без подсказки (ссылки в статье нет) → Transformer Circuits, P2 в [[Reading Queue]]
 
 ## Relevance to seminar
 → [[Seminar Outline#Part 1 — What is Weight-Space Programming?]]

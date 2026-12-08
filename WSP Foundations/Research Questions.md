@@ -9,7 +9,10 @@ tags: [wsp, research-questions]
 
 *alias: Why Can LLMs Program Weights?*
 
-↑ [[Weight-Space Programming — MOC]] · источники: [[Sparks of Weight-Space Programming]], [[WSP Replications and Limitations]], [[AudioWSP — Critical Analysis]]
+↑ [[Weight-Space Programming — MOC]] · источники: [[Sparks of Weight-Space Programming]], [[WSP Replications and Limitations]], [[AudioWSP — Critical Analysis]] · история: [[Historical Foundations of Weight-Space Programming]]
+
+> [!warning] Возможность ≠ объяснение
+> Software 2.0, fast weight programmers и Tracr показывают, что программировать веса **можно**. Но объяснить, почему это умеет LLM общего назначения, они **не могут**: каждого из этих авторов весов строили или обучали именно для этой задачи. Не использовать их как ответ на Q1 / Q2. → [[Historical Foundations of Weight-Space Programming]]
 
 > [!important] Правила
 > - Возвращаться сюда после каждого источника.
@@ -61,9 +64,12 @@ tags: [wsp, research-questions]
 - **Counterarguments:**
 - **Open questions:**
 - **Evidence needed:** <!-- что дают label permutation experiments? -->
+<!-- ориентир: Sparks Exp. 3, где Astra находит метод Elhage et al. «без подсказки». Как отличить переоткрытие от припоминания из pretraining? -->
+
 
 ## Q4 — Algorithmic functions
 **Насколько применим WSP, когда функцию можно выразить алгоритмически?**
+<!-- ориентир: Tracr как формальный эталон «программа → веса» → [[Historical Foundations of Weight-Space Programming#3. Tracr — Compiled Transformers as a Laboratory for Interpretability (2023)|Tracr]] -->
 - **Established findings:**
 - **Authors' hypotheses:**
 - **My hypotheses:**
@@ -113,6 +119,7 @@ tags: [wsp, research-questions]
 
 ## Q9 — LLM as optimizer
 **Может ли LLM выступать в качестве reasoning-based optimizer?**
+<!-- ориентир: в Software 2.0 автор весов — оптимизатор, в FWP — обученная сеть → [[Historical Foundations of Weight-Space Programming]] -->
 - **Established findings:**
 - **Authors' hypotheses:**
 - **My hypotheses:**

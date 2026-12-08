@@ -24,7 +24,8 @@ tags: [seminar, outline]
 
 ## Part 1 — What is Weight-Space Programming?
 *⏱ 6 min*
-Source: [[Sparks of Weight-Space Programming]]
+Source: [[Sparks of Weight-Space Programming]], [[Historical Foundations of Weight-Space Programming]]
+- [ ] Исторический контекст: таблица четырёх парадигм «кто пишет веса» (1 слайд, ~1 min, уложить в 6 min части)
 - [ ] Определение
 - [ ] Reading / writing / editing: по одному примеру
 - [ ] WSP vs gradient descent (таблица)
@@ -36,6 +37,7 @@ Source: [[WSP Replications and Limitations]], [[Research Questions]] Q1–Q5
 - [ ] "Compile programs into weights": разреженность, декомпиляция
 - [ ] "Reading = reading the input layer"
 - [ ] Гипотезы происхождения: таблица *established / hypothesis / open*
+- [ ] Оговорка: FWP и Tracr показывают, что программировать веса можно, но не объясняют, откуда это у LLM ([[Historical Foundations of Weight-Space Programming]])
 - [ ] Где WSP ломается (MNIST, data-dependent tasks)
 
 ## Part 3 — Math toolkit
@@ -89,6 +91,8 @@ Source: [[AudioWSP — Critical Analysis]]
 | Почему удаление направления не ломает модель? | | [[AudioWSP — Weight Surgery#What is protected, what is not]] |
 | LLM правда "понимает" веса? | | [[Research Questions#Q3 — Understanding vs recognition|Q3]] |
 | PCA vs SVD разностей: в чём разница? | | [[PCA and SVD#Part III — Subtle cases]] |
+| Это не то же самое, что hypernetworks / fast weights / Tracr? | | [[Historical Foundations of Weight-Space Programming]] |
+| Делал ли кто-то WSP для аудио, кроме Ishiki? | | Magenta blog, P2 в [[Reading Queue#P2 — если успею или если семинар перенесут на 22 Dec]] |
 
 ## Slides checklist
 - [ ] Слайды сделаны

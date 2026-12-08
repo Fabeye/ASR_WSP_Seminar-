@@ -18,12 +18,13 @@ time_budget_h: 14-16
 | Блок | Min | Max |
 |---|---|---|
 | P0 reading (Sparks, Turing, 4 math videos, HF page, math doc) | 7.0 h | 10.2 h |
+| P0 historical minimum (Software 2.0, FWP abstract, Tracr abstract + intro), *добавлено 8 Dec* | 0.4 h | 0.5 h |
 | P0 experiment (NumPy) | 1.0 h | 1.5 h |
 | P1 (3B1B ×2, GEVD, 2 WSP papers, LEACE) | 2.6 h | 3.7 h |
 | Слайды + репетиция *(моя оценка, в брифе нет)* | 3.0 h | 4.0 h |
-| **Итого** | **13.6 h** | **19.4 h** |
+| **Итого** | **14.0 h** | **19.9 h** |
 
-> [!warning] При верхних оценках бюджет 14–16 h превышен на ~3.5 h
+> [!warning] При верхних оценках бюджет 14–16 h превышен на ~4 h
 > Что резать первым, если отстаю:
 > 1. P1 WSP-статьи (2611.37841, 2611.08070): читать только abstract + limitations, ~20 min вместо ~1.5 h.
 > 2. 3B1B: только если геометрия реально неясна.
@@ -36,6 +37,7 @@ time_budget_h: 14-16
 - [ ] [[Sparks of Weight-Space Programming]]
 - [ ] [[WSP Replications and Limitations#1. Turing Institute replication (P0)|Turing replication]] (§2.1, 2.1.1, 2.2, 3.1, 3.2, 7)
 - [ ] Первый проход по [[Research Questions]] Q1–Q5: записать *my hypotheses* до чтения P1
+- [ ] *(добавлено 8 Dec, можно сделать в ближайший день)* [[Historical Foundations of Weight-Space Programming]]: минимум ≤ 30 min, сразу после Sparks
 
 ### Mon 8 Dec: PCA, SVD, eigenvectors
 - [ ] [[PCA and SVD]]: StatQuest + Brunton
