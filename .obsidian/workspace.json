@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 260.16668701171875
+    "width": 259.5
   },
   "right": {
     "id": "840e99638d41dd22",
@@ -99,7 +99,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Weight-Space Programming — MOC.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +117,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Weight-Space Programming — MOC.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +159,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Weight-Space Programming — MOC.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -180,13 +177,13 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1796748648375-ao2b6jg",
-                      "conversationId": "conv-1796748649874-jyej6nqp3"
+                      "tabId": "tab-1796637308930-5wb2fs0",
+                      "conversationId": "conv-1796637323296-lo6mu7krp"
                     }
                   ],
-                  "activeTabId": "tab-1796748648375-ao2b6jg",
+                  "activeTabId": "tab-1796637308930-5wb2fs0",
                   "expandedTitleTabIds": [
-                    "tab-1796748648375-ao2b6jg"
+                    "tab-1796637308930-5wb2fs0"
                   ]
                 }
               },
@@ -224,38 +221,39 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "71fa34a3fbad140d",
+  "active": "12912d2add8a5b9d",
   "lastOpenFiles": [
+    "Pasted image 20261209162539.png",
+    "Planning/Reading Queue.md",
+    "WSP Foundations/Historical Foundations of Weight-Space Programming.md",
     "Pasted image 20261208230041.png",
     "Pasted image 20261208222837.png",
-    "WSP Foundations/Historical Foundations of Weight-Space Programming.md",
-    "Planning/Reading Queue.md",
-    "WSP Foundations/Sparks of Weight-Space Programming.md",
-    "Planning/Seminar Preparation Tracker.md.tmp.20044.3cffd3fc46b1",
-    "Planning/Seminar Preparation Tracker.md.tmp.20044.44c80b4edbab",
-    "Planning/Seminar Preparation Tracker.md.tmp.20044.716cc440cc32",
-    "Weight-Space Programming — MOC.md.tmp.20044.c7fe36b738cb",
-    "Planning/Research Backlog.md.tmp.20044.2a428a156fad",
-    "Planning/Seminar Outline.md.tmp.20044.953fef032127",
-    "Planning/Seminar Outline.md.tmp.20044.a71f610879a6",
-    "Planning/Seminar Outline.md.tmp.20044.14488b814d70",
-    "WSP Foundations/Research Questions.md.tmp.20044.14b216ecf9cd",
-    "WSP Foundations/Research Questions.md.tmp.20044.c46d945ec508",
-    "Weight-Space Programming — MOC.md",
     "Planning/Research Backlog.md",
     "Planning/Seminar Outline.md",
+    "README.md",
+    "Weight-Space Programming — MOC.md",
+    "Planning/sedcAPTpW",
+    "Planning/sedBJwFJh",
+    "Planning/Seminar Outline.md.tmp.750066.a5a00131e137",
     "Experiments/Practical Experiments.md",
+    "Experiments/Practical Experiments.md.tmp.750066.670a224d14dd",
     "AudioWSP/AudioWSP — Critical Analysis.md",
+    "AudioWSP/AudioWSP — Critical Analysis.md.tmp.750066.71f007701811",
     "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md",
+    "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md.tmp.750066.0108c55f1299",
+    "Math/sedyv9TzW",
     "AudioWSP/AudioWSP — Weight Surgery.md",
+    "AudioWSP/AudioWSP — Weight Surgery.md.tmp.750066.72815c9516f6",
     "AudioWSP/AudioWSP — Main Paper.md",
+    "AudioWSP/AudioWSP — Main Paper.md.tmp.750066.14b9ce1d6ae2",
     "Math/Generalized Eigenvalue Decomposition.md",
+    "Math/Generalized Eigenvalue Decomposition.md.tmp.750066.fb521685ca7c",
     "Math/Least Squares and Constrained Optimization.md",
     "Math/Orthogonal Projections and Subspaces.md",
     "Math/PCA and SVD.md",
     "WSP Foundations/Research Questions.md",
     "WSP Foundations/WSP Replications and Limitations.md",
-    "README.md",
+    "WSP Foundations/Sparks of Weight-Space Programming.md",
     "Planning/Seminar Preparation Tracker.md",
     "Templates/Concept Note Template.md",
     "Templates/Paper Note Template.md",

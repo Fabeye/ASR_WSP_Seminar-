@@ -98,7 +98,7 @@ Software 3.0 - Revisited concept from Karpathyan, in 2025. 3.0 is 'programing' v
 - [ ] Как это связано с Hypernetworks, Test-Time Learning и динамическими адаптерами? → [[Research Backlog#P3 topics]]
 
 **Notes:**
-
+![[Pasted image 20261209162539.png]]
 ## 3. Tracr — Compiled Transformers as a Laboratory for Interpretability (2023)
 
 > [!info] Source
