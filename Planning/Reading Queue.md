@@ -31,11 +31,11 @@ updated: 2026-12-08
 
 Все три источника цитируются в одном предложении введения Sparks. Карточки, наводящие вопросы и таблица парадигм: [[Historical Foundations of Weight-Space Programming]].
 
-| ✔ | Source | Type | Time | Scope до семинара | Цель чтения |
-|---|---|---|---|---|---|
-| [ ] ⚠ | [Software 2.0](https://karpathy.medium.com/software-2-0-a64152b37c35) (Karpathy, 2017) | historical precursor | 10 min | full article | Веса как код, оптимизация как поиск программы в непрерывном пространстве |
-| [ ] ✓ | [Linear Transformers Are Secretly Fast Weight Programmers](https://arxiv.org/abs/2102.11174) (Schlag, Irie, Schmidhuber, 2021) | historical precursor | 3–5 min | **только Abstract** (полное чтение P3) | Slow / fast weights: сеть, программирующая веса другой сети |
-| [ ] ✓ | [Tracr](https://arxiv.org/abs/2301.05062) (Lindner et al., NeurIPS 2023) | historical precursor | 10–15 min | **Abstract + Introduction** (полное чтение P2) | Компиляция формальной программы (RASP) в веса Transformer без gradient descent |
+| ✔     | Source                                                                                                                         | Type                 | Time      | Scope до семинара                              | Цель чтения                                                                    |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------ | -------------------- | --------- | ---------------------------------------------- | ------------------------------------------------------------------------------ |
+| [ ⚠]  | [Software 2.0](https://karpathy.medium.com/software-2-0-a64152b37c35) (Karpathy, 2017)                                         | historical precursor | 10 min    | full article                                   | Веса как код, оптимизация как поиск программы в непрерывном пространстве       |
+| [ ✓]  | [Linear Transformers Are Secretly Fast Weight Programmers](https://arxiv.org/abs/2102.11174) (Schlag, Irie, Schmidhuber, 2021) | historical precursor | 3–5 min   | **только Abstract** (полное чтение P3)         | Slow / fast weights: сеть, программирующая веса другой сети                    |
+| [ ] ✓ | [Tracr](https://arxiv.org/abs/2301.05062) (Lindner et al., NeurIPS 2023)                                                       | historical precursor | 10–15 min | **Abstract + Introduction** (полное чтение P2) | Компиляция формальной программы (RASP) в веса Transformer без gradient descent |
 
 ⚠ Medium вернул 403 на автоматическую проверку; URL взят напрямую из Sparks.
 
