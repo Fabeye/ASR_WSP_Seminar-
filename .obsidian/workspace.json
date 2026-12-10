@@ -11,6 +11,30 @@
             "id": "12912d2add8a5b9d",
             "type": "leaf",
             "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20261208222837.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261208222837"
+            }
+          },
+          {
+            "id": "4dd6ce6836fb64f5",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20261210130523.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261210130523"
+            }
+          },
+          {
+            "id": "2e1593b1531dd331",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
                 "file": "WSP Foundations/Historical Foundations of Weight-Space Programming.md",
@@ -21,7 +45,8 @@
               "title": "Historical Foundations of Weight-Space Programming"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -83,7 +108,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 259.5
+    "width": 241.5
   },
   "right": {
     "id": "840e99638d41dd22",
@@ -221,21 +246,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "12912d2add8a5b9d",
+  "active": "2e1593b1531dd331",
   "lastOpenFiles": [
-    "Pasted image 20261210132301.png",
-    "Pasted image 20261210132226.png",
-    "Pasted image 20261210131846.png",
-    "Pasted image 20261210131533.png",
-    "Pasted image 20261210131212.png",
-    "Pasted image 20261210131051.png",
-    "Pasted image 20261210130603.png",
-    "Pasted image 20261210130550.png",
-    "Pasted image 20261210130537.png",
-    "Pasted image 20261210130523.png",
-    "Pasted image 20261210130519.png",
-    "Planning/Reading Queue.md",
+    "Images/Pasted image 20261208222837.png",
+    "Images/Pasted image 20261210130511.png",
+    "Images/Pasted image 20261210130523.png",
     "WSP Foundations/Historical Foundations of Weight-Space Programming.md",
+    "Images",
+    "Images/Pasted image 20261210132301.png",
+    "Images/Pasted image 20261210132226.png",
+    "Images/Pasted image 20261210131846.png",
+    "Images/Pasted image 20261210131533.png",
+    "Images/Pasted image 20261210131212.png",
+    "Images/Pasted image 20261210131051.png",
+    "Images/Pasted image 20261210130603.png",
+    "Images/Pasted image 20261210130550.png",
+    "Planning/Reading Queue.md",
     "Planning/Research Backlog.md",
     "Planning/Seminar Outline.md",
     "README.md",
@@ -255,7 +281,6 @@
     "AudioWSP/AudioWSP — Main Paper.md",
     "AudioWSP/AudioWSP — Main Paper.md.tmp.750066.14b9ce1d6ae2",
     "Math/Generalized Eigenvalue Decomposition.md",
-    "Math/Generalized Eigenvalue Decomposition.md.tmp.750066.fb521685ca7c",
     "Math/Least Squares and Constrained Optimization.md",
     "Math/Orthogonal Projections and Subspaces.md",
     "Math/PCA and SVD.md",
