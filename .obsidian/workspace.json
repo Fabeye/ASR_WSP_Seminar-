@@ -11,13 +11,42 @@
             "id": "7381fa7ad74d7e55",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20261217015128.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261217015128"
+            }
+          },
+          {
+            "id": "05fe379d28a0a85a",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20261217004616.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261217004616"
+            }
+          },
+          {
+            "id": "a18deff738de308e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "WSP Foundations/Sparks of Weight-Space Programming.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Sparks of Weight-Space Programming"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -220,25 +249,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "71fa34a3fbad140d",
+  "active": "a18deff738de308e",
   "lastOpenFiles": [
-    "Images/Pasted image 20261214231128.png",
-    "Images/Pasted image 20261216003848.png",
+    "Planning/Reading Queue.md",
+    "WSP Foundations/WSP Replications and Limitations.md",
+    "WSP Foundations/WSP Interlude about Induciton Head preventing copying.md",
+    "WSP Foundations/Logical and algorithmic operations as mathematical operations.md",
+    "Images/Pasted image 20261217015128.png",
+    "Images/Pasted image 20261217004616.png",
+    "Images/Pasted image 20261217014910.png",
+    "Images/Pasted image 20261217014529.png",
+    "Images/Pasted image 20261217014249.png",
     "WSP Foundations/Sparks of Weight-Space Programming.md",
-    "Images/Pasted image 20261216003348.png",
-    "Images/Pasted image 20261215001535.png",
-    "Images/Pasted image 20261215001341.png",
-    "Images/Pasted image 20261215001330.png",
-    "Images/Pasted image 20261215001321.png",
-    "Images/Pasted image 20261214235635.png",
-    "Images/Pasted image 20261214235633.png",
-    "Images/Pasted image 20261214235035.png",
-    "Images/Pasted image 20261214234111.png",
+    "Images/Pasted image 20261217012344.png",
+    "Images/Pasted image 20261217010059.png",
+    "Images/Pasted image 20261217004727.png",
+    "Images/Pasted image 20261217004702.png",
+    "Images/Pasted image 20261214231128.png",
     "WSP Foundations/SVD Interpretation on weight space.md",
     "WSP Foundations/SVD Likbez.md",
-    "WSP Foundations/WSP Interlude about Induciton Head preventing copying.md",
-    "WSP Foundations/WSP Replications and Limitations.md",
-    "Planning/Reading Queue.md",
     "WSP Foundations/Historical Foundations of Weight-Space Programming.md",
     "Images",
     "Planning/Seminar Preparation Tracker.md.tmp.20044.3cffd3fc46b1",
@@ -266,7 +295,6 @@
     "README.md",
     "Planning/Seminar Preparation Tracker.md",
     "Templates/Concept Note Template.md",
-    "Templates/Paper Note Template.md",
-    "Untitled.md"
+    "Templates/Paper Note Template.md"
   ]
 }

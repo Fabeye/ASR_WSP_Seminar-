@@ -18,10 +18,10 @@ updated: 2026-12-08
 
 ### WSP origin
 
-| ✔ | Source | Type | Time | Note | Цель чтения |
-|---|---|---|---|---|---|
-| [ ] | [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/) (MIT CSAIL, 2 Nov 2026) | primary | 60–90 min | [[Sparks of Weight-Space Programming]] | Определение WSP; read / write / edit; что доказано, а что интерпретация |
-| [ ] | [Replicating and Extending WSP](https://arxiv.org/html/2611.21449v1) (Turing Institute, 16 Nov 2026) | replication | 45–60 min | [[WSP Replications and Limitations#1. Turing Institute replication (P0)]] | Компиляция программ в веса vs угадывание; откуда способность. Только §2.1, 2.1.1, 2.2, 3.1, 3.2, 7 |
+| ✔   | Source                                                                                                                 | Type        | Time      | Note                                                                      | Цель чтения                                                                                        |
+| --- | ---------------------------------------------------------------------------------------------------------------------- | ----------- | --------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [ ] | [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/) (MIT CSAIL, 2 Nov 2026) | primary     | 60–90 min | [[Sparks of Weight-Space Programming]]                                    | Определение WSP; read / write / edit; что доказано, а что интерпретация                            |
+| [ ] | [Replicating and Extending WSP](https://arxiv.org/html/2611.21449v1) (Turing Institute, 16 Nov 2026)                   | replication | 45–60 min | [[WSP Replications and Limitations#1. Turing Institute replication (P0)]] | Компиляция программ в веса vs угадывание; откуда способность. Только §2.1, 2.1.1, 2.2, 3.1, 3.2, 7 |
 
 **Достаточное понимание:**
 - *Sparks:* могу за 3 минуты объяснить, что такое WSP, и назвать по одному примеру reading, writing и editing. Знаю, какие задачи решены генерацией чисел, а какие через Python. Могу назвать 2 утверждения, которые являются интерпретацией, а не результатом.
