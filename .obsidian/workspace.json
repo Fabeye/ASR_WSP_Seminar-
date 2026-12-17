@@ -35,12 +35,14 @@
             "id": "a18deff738de308e",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Images/Pasted image 20261217220033.png"
+                "file": "WSP Foundations/Sparks of Weight-Space Programming.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261217220033"
+              "icon": "lucide-file",
+              "title": "Sparks of Weight-Space Programming"
             }
           },
           {
@@ -56,7 +58,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -259,9 +261,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "708352efd8f86cd2",
+  "active": "a18deff738de308e",
   "lastOpenFiles": [
     "Images/Pasted image 20261217220033.png",
+    "Images/Pasted image 20261217182512.png",
     "WSP Foundations/Sparks of Weight-Space Programming.md",
     "WSP Foundations/Why stuck reasoning is a vector.md",
     "Images/Pasted image 20261217220025.png",
@@ -271,7 +274,6 @@
     "Images/Pasted image 20261217191205.png",
     "Images/Pasted image 20261217190416.png",
     "Images/Pasted image 20261217182555.png",
-    "Images/Pasted image 20261217182512.png",
     "Images/Pasted image 20261217170827.png",
     "Planning/Reading Queue.md",
     "WSP Foundations/WSP Replications and Limitations.md",
