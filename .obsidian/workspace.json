@@ -37,12 +37,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WSP Foundations/Sparks of Weight-Space Programming.md",
+                "file": "WSP Foundations/WSP Replications and Limitations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sparks of Weight-Space Programming"
+              "title": "WSP Replications and Limitations"
             }
           },
           {
@@ -263,9 +263,13 @@
   },
   "active": "a18deff738de308e",
   "lastOpenFiles": [
+    "Pasted image 20261219002657.png",
+    "Pasted image 20261218233905.png",
+    "Planning/Reading Queue.md",
+    "WSP Foundations/WSP Replications and Limitations.md",
+    "WSP Foundations/Sparks of Weight-Space Programming.md",
     "Images/Pasted image 20261217220033.png",
     "Images/Pasted image 20261217182512.png",
-    "WSP Foundations/Sparks of Weight-Space Programming.md",
     "WSP Foundations/Why stuck reasoning is a vector.md",
     "Images/Pasted image 20261217220025.png",
     "Images/Pasted image 20261217220016.png",
@@ -274,9 +278,6 @@
     "Images/Pasted image 20261217191205.png",
     "Images/Pasted image 20261217190416.png",
     "Images/Pasted image 20261217182555.png",
-    "Images/Pasted image 20261217170827.png",
-    "Planning/Reading Queue.md",
-    "WSP Foundations/WSP Replications and Limitations.md",
     "WSP Foundations/WSP Interlude about Induciton Head preventing copying.md",
     "WSP Foundations/Logical and algorithmic operations as mathematical operations.md",
     "WSP Foundations/SVD Interpretation on weight space.md",
