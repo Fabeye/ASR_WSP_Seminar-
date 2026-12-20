@@ -16,33 +16,9 @@ tags: [wsp, audiowsp, paper]
 
 ↑ [[Weight-Space Programming — MOC]] · deep dives: [[AudioWSP — Weight Surgery]] · [[AudioWSP — One-Forward-Pass Optimizer]] · [[AudioWSP — Critical Analysis]]
 
-> [!info] Source
-> - **Main (interactive):** [HF Space](https://huggingface.co/spaces/ishiki-labs/weight-space-programming-for-audio-models) · [direct page](https://ishiki-labs-weight-space-programming-for-audio-models.static.hf.space/index.html)
-> - **Math reference:** [AUDIOWSP_UNIFIED_ARCHITECTURE_AND_MATHEMATICS.md](https://github.com/ishikilabsinc/audiowsp/blob/93417c4efd15eb9ee724ce24ca106006a1cce251/AUDIOWSP_UNIFIED_ARCHITECTURE_AND_MATHEMATICS.md)
-> - **Code:** [ishikilabsinc/audiowsp @93417c4](https://github.com/ishikilabsinc/audiowsp/tree/93417c4efd15eb9ee724ce24ca106006a1cce251)
-> - **Type:** primary research, industry lab, interactive web article. *Peer review: не указано, проверить.*
-> - **Time:** 2.5–3.5 h + 60–90 min math doc параллельно
-> - **Достаточное понимание:** для каждого блока: задача, инструмент, главный результат, одно слабое место. Blocks 2 и 4: вывод на доске.
+## TL;DR
 
-> [!note] Что проверено при создании заметки (7 Dec 2026)
-> - Авторы, дата (18 Nov 2026) и названия блоков взяты со страницы HF.
-> - Две задачи: **Audio Deepfake Detection** и **ASR**.
-> - TL;DR (факт со страницы): LLM-агенту дали Python sandbox, он итеративно смотрел на ошибки модели на practice clips, писал код редактирования весов и проверял результат; агент *"converged on six reusable weight-space building blocks"*. Это важно для [[Research Questions#Q6 — WSP vs classical linear algebra|Q6]] / [[Research Questions#Q7 — What needs an LLM|Q7]].
-> - Содержание блоков **не пересказано**, его заполняешь ты.
-
-> [!warning] Расхождения между брифом, HF-страницей и math doc
-> | Block | Название в брифе | Название на HF-странице | Название в math doc |
-> |---|---|---|---|
-> | 1 | Augmentation Sensitivity | Benchmarking Weight Sensitivity to Audio Augmentations | Acoustic Nuisance Profiler |
-> | 2 | Weight Surgery | Removing Augmentation Sensitivity Without Drop in Performance | Null-Space Surgery & GEVD Projection Surgery |
-> | 3 | Multi-layer and Temporal Context | Increasing Context Across Layers | Multi-Tap & One-Sided Rectified Quadratic RKHS Lifting |
-> | 4 | One-Forward-Pass Optimization | Finding the Optimal Weights in One Forward Pass | OFP / FPO-1 |
-> | 5 | Weight Compression | Compressing Audio Model Weights | **Velocity-Preserving Compression (OT-SVD)** |
-> | 6 | Speech Pathways | Consolidating Orthogonal Speech Pathways Into a Single 13.31B Checkpoint | **Dual-Head 40ms CTC Loop Guard & 4-Backbone Neural Span Consensus** |
->
-> Block 5 в math doc сфокусирован на сохранении *frame-to-frame velocity*, а не на generic low-rank. Block 6 в math doc описывает CTC loop guard и multi-backbone rescoring. Model merging там не главное. Сверь фокус блоков 5–6 с HF-страницей, прежде чем строить слайды.
-
----
+Inspired by Weight-Space Programming (**WSP**) [[Takehi et al., 2026](https://rikiyat.github.io/blog/weight-space-programming/)], we gave an LLM agent a Python sandbox to iteratively inspect audio model errors on practice clips, write direct weight-editing code, and verify the result in a single forward pass. Across both Audio Deepfake Detection and Speech Recognition, the agent converged on **six reusable weight-space building blocks** packaged in our open-source [`audiowsp`](https://github.com/ishikilabsinc/audiowsp) harness:
 
 ## Research question
 
@@ -70,6 +46,9 @@ Priority: **максимальный** → подробно в [[AudioWSP — We
 - Weak spot:
 
 ## Block 3 — Temporal and Layer Context
+
+
+
 Priority: **средний**. Концептуально, без RKHS-теории.
 Math: [[Least Squares and Constrained Optimization]]
 - Почему разные слои encoder несут разную информацию? 🎧 (ср. layer-wise probing wav2vec2 / WavLM)

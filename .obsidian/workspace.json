@@ -37,12 +37,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Math/PCA and SVD.md",
+                "file": "AudioWSP/AudioWSP — Main Paper.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PCA and SVD"
+              "title": "AudioWSP — Main Paper"
             }
           },
           {
@@ -263,20 +263,25 @@
   },
   "active": "a18deff738de308e",
   "lastOpenFiles": [
-    "Images/Pasted image 20261220012229.png",
-    "Images/Pasted image 20261220011217.png",
-    "Images/Pasted image 20261219235059.png",
+    "Math/Least Squares and Constrained Optimization.md",
+    "AudioWSP/AudioWSP — Main Paper.md",
+    "Images/Pasted image 20261221013308.png",
+    "AudioWSP/AudioWSP — Weight Surgery.md",
+    "My Tears.md",
+    "Images/Pasted image 20261221011459.png",
+    "Images/Pasted image 20261221010939.png",
+    "Images/Pasted image 20261221010440.png",
+    "Images/Pasted image 20261221010430.png",
+    "Images/Pasted image 20261221005101.png",
+    "Images/Pasted image 20261220235929.png",
+    "Images/Pasted image 20261220235124.png",
+    "Images/Pasted image 20261220234901.png",
+    "Images/Pasted image 20261220234655.png",
+    "AudioWSP/AudioWSP — Critical Analysis.md",
+    "Planning/Reading Queue.md",
     "Math/PCA and SVD.md",
-    "Images/Pasted image 20261220011315.png",
-    "Images/Pasted image 20261220010905.png",
-    "Images/Pasted image 20261219191142.png",
     "WSP Foundations/SVD Likbez.md",
     "WSP Foundations/SVD Interpretation on weight space.md",
-    "Images/Pasted image 20261219174212.png",
-    "Images/Pasted image 20261219173954.png",
-    "Images/Pasted image 20261219173758.png",
-    "Images/Pasted image 20261219173727.png",
-    "Planning/Reading Queue.md",
     "Weight-Space Programming — MOC.md",
     "WSP Foundations/WSP Replications and Limitations.md",
     "WSP Foundations/Sparks of Weight-Space Programming.md",
@@ -297,16 +302,11 @@
     "Planning/Research Backlog.md",
     "Planning/Seminar Outline.md",
     "Experiments/Practical Experiments.md",
-    "AudioWSP/AudioWSP — Critical Analysis.md",
     "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md",
-    "AudioWSP/AudioWSP — Weight Surgery.md",
-    "AudioWSP/AudioWSP — Main Paper.md",
     "Math/Generalized Eigenvalue Decomposition.md",
-    "Math/Least Squares and Constrained Optimization.md",
     "Math/Orthogonal Projections and Subspaces.md",
     "WSP Foundations/Research Questions.md",
     "README.md",
-    "Planning/Seminar Preparation Tracker.md",
-    "Templates/Concept Note Template.md"
+    "Planning/Seminar Preparation Tracker.md"
   ]
 }
