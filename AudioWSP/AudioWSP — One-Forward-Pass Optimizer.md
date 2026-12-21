@@ -27,42 +27,7 @@ $$
 \min_w \|\Phi w-y\|_{\Pi}^{2}+\lambda\|w\|^{2} \quad\text{s.t.}\quad C_{\text{aug}}^Tw=0
 $$
 
-## My derivation
-<!-- Сделай в [[Least Squares and Constrained Optimization#4. Equality-constrained ridge (Lagrange multipliers)]], сюда перенеси только итог. -->
-$$
-w^* = \;?
-$$
 
-## Authors' formulation (math doc, Block 4), для сверки
-$$
-A = R^TR+\lambda I_D,\qquad
-W_{\text{LCMV}} = A^{-1}D_K - A^{-1}C_J\left(C_J^TA^{-1}C_J+\epsilon I_J\right)^{-1}C_J^TA^{-1}D_K
-$$
-плюс Woodbury для $A^{-1}V$.
-
-| Символ | Shape | Что это | Аналог в моём выводе |
-|---|---|---|---|
-| $R$ | $M\times D$ | low-rank covariance factor | |
-| $D_K$ | $D\times K$ | task / generator mean-shift vectors | |
-| $C_J$ | $D\times J$ | nuisance drift constraints | $C_{\text{aug}}$ |
-| $\pi_i$ | scalar | "Boltzmann-focal" sample weights | $\Pi$ |
-| $\epsilon$ | scalar | | |
-
-- [ ] Совпадает ли мой $w^*$ с $W_{\text{LCMV}}$? Если нет, чем отличается правая часть?
-- [ ] При $\epsilon>0$ ограничение выполняется точно?
-- [ ] Откуда $C_J$: тот же $U_{\text{nuis}}$ из [[AudioWSP — Weight Surgery|Block 1]]?
-
-## Verification checklist (по коду и тексту)
-
-### "One forward pass": что это значит
-- [ ] Что считается за "1 pass"? Только накопление статистик $\Phi^T\Pi\Phi$, $D_K$, $C_J$? А извлечение признаков?
-- [ ] Веса $\pi_i$ зависят от margin $m_i$, а margin от чего? Нужен ли для этого предварительный классификатор / ещё один проход?
-- [ ] Парные nuisance-примеры для $C_J$: входят ли их forward passes в "один проход"?
-
-### Data
-- [ ] Сколько train / calibration examples? (в бенчмарке видны: train 12,371; V3_DEV 3,199; ASV5_MC 2,400; Tel 960; held-out 1,200; **проверить**, что из этого используется для fit, а что для eval)
-- [ ] Не пересекаются ли данные для $C_J$ с evaluation? ("EvalFirewall" в harness: что он проверяет?)
-- [ ] Признаки грузятся из `/dev/shm/...npy`, в репозитории их нет. Воспроизводимо ли без них?
 
 ### Fairness of AdamW comparison
 - [ ] `run_backprop_experiment` ([L88](https://github.com/ishikilabsinc/audiowsp/blob/93417c4efd15eb9ee724ce24ca106006a1cce251/benchmarks/benchmark_fpo1_vs_backprop.py#L88-L126)): какая loss? Есть ли там constraint / nuisance-информация / те же sample weights?
