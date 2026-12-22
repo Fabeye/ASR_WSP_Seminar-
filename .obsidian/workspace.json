@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AudioWSP/AudioWSP — Main Paper.md",
+                "file": "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AudioWSP — Main Paper"
+              "title": "AudioWSP — One-Forward-Pass Optimizer"
             }
           }
         ]
@@ -226,8 +226,8 @@
   },
   "active": "6561b022e96bc7cf",
   "lastOpenFiles": [
-    "AudioWSP/AudioWSP — Weight Surgery.md",
     "AudioWSP/AudioWSP — Main Paper.md",
+    "AudioWSP/AudioWSP — Weight Surgery.md",
     "Images/Pasted image 20261222223345.png",
     "Experiments/Practical Experiments.md",
     "Images/Pasted image 20261223005521.png",
