@@ -11,10 +11,14 @@
             "id": "6561b022e96bc7cf",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "AudioWSP/AudioWSP — Weight Surgery.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "AudioWSP — Weight Surgery"
             }
           }
         ]
@@ -220,17 +224,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "708352efd8f86cd2",
+  "active": "6561b022e96bc7cf",
   "lastOpenFiles": [
+    "AudioWSP/AudioWSP — Main Paper.md",
+    "Images/Pasted image 20261222223345.png",
     "Experiments/Practical Experiments.md",
     "Images/Pasted image 20261223005521.png",
     "Images/Pasted image 20261223005518.png",
     "Images/Pasted image 20261223005443.png",
     "Images/Pasted image 20261223005348.png",
     "Images/Pasted image 20261223005233.png",
-    "AudioWSP/AudioWSP — Main Paper.md",
     "Images/Pasted image 20261222231618.png",
-    "Images/Pasted image 20261222223345.png",
     "Images/Pasted image 20261222221445.png",
     "Images/Pasted image 20261222221250.png",
     "Images/Pasted image 20261222215449.png",
