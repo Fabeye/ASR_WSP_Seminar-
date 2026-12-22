@@ -5,63 +5,174 @@ status: not-started
 tags: [experiments, numpy]
 code_dir: Experiments/code
 ---
+# **1. Deepfake Detection — Blocks 2A, 3, 4, 5**
 
-# Practical Experiments
+### **Какие модели сравниваются?**
 
-↑ [[Weight-Space Programming — MOC]] · math: [[PCA and SVD]] · [[Orthogonal Projections and Subspaces]] · [[Least Squares and Constrained Optimization]]
+|Модель|Параметры|Описание|
+|---|---|---|
+|W2V2-AASIST|318M|Исходный baseline|
+|AudioWSP Full|318M|Итоговый детектор с WSP-модификациями, включая методы Blocks 2A, 3 и 4|
+|AudioWSP Compact|86.8M|Сжатая версия детектора — Block 5|
 
-> [!tip] Код класть в `Experiments/code/`, картинки в `Experiments/figures/`, сюда вставлять `![[...png]]` и выводы.
-> Цель: **иллюстрации для семинара**, а не библиотека. Каждая картинка должна отвечать на один вопрос.
+Это сравнение итоговых моделей, **не ablation study отдельных блоков**.
 
-## Mandatory — NumPy PCA / projection demo
-**Бюджет:** 60–90 min. При нехватке времени только пункты 1–6.
+## **1.1. Качество детекции дипфейков (EER ↓)**
 
-| # | Step | Что проверить (sanity check) | Слайд? | ✔ |
-|---|---|---|---|---|
-| 1 | 2D данные с коррелированными признаками | $\hat\Sigma$ ≈ заданная $\Sigma$ | | [ ] |
-| 2 | PCA через `eigh` ковариации | собственные значения отсортированы, $V^TV=I$ | | [ ] |
-| 3 | PCA через SVD центрированных данных | совпадение с п.2 **до знака**; $\lambda_i = s_i^2/(N-1)$ или $/N$? | | [ ] |
-| 4 | Визуализация principal directions | стрелки длиной $\propto\sqrt{\lambda_i}$ | ✔ | [ ] |
-| 5 | Projection onto a nuisance direction | $P^2=P$, $P^T=P$ численно | | [ ] |
-| 6 | Orthogonal removal: $h' = (I-uu^T)h$ | $u^Th' \approx 0$ | ✔ | [ ] |
-| 7 | Наивная проекция теряет task info | task direction $t$ не ⟂ $u$; сравнить accuracy линейного классификатора до/после наивной и task-orthogonal проекции | ✔✔ | [ ] |
-| 8 | Constrained ridge на synthetic data | train: label коррелирует с nuisance; test: корреляция сломана. Ridge vs constrained ridge на test | ✔✔ | [ ] |
+|Датасет|Baseline|WSP Full|WSP Compact|
+|---|---|---|---|
+|ASVspoof 2019 LA|0.22%|**0.12%**|0.16%|
+|ASVspoof 2021 LA|8.11%|**1.42%**|1.51%|
+|ASVspoof 2021 DF|6.63%*|**1.98%**|2.19%|
+|In-The-Wild|11.22%|**2.51%**|2.72%|
+|DECRO|9.57%|**1.30%**|1.41%|
+|ASVspoof 5|16.25%|**5.73%**|5.80%|
+|DFADD|11.88%|**0.27%**|0.53%|
+|TIMIT-TTS Clean|2.09%|**0.01%**|0.03%|
+|TIMIT-TTS DTW|10.51%|**0.69%**|0.93%|
+|TIMIT-TTS Augmented|2.14%|**0.46%**|1.17%|
+|TIMIT-TTS DTW + Aug|12.84%|**1.85%**|1.86%|
+|MULTISpoof|14.62%|**2.94%**|3.32%|
+|Fake-or-Real|7.42%|**3.13%**|4.29%|
+|MLAAD|15.40%|**6.84%**|7.51%|
+|DiffSSD|18.90%|**8.92%**|9.77%|
+|**Macro EER**|**9.85%***|**2.54%**|**2.88%**|
 
-### Synthetic setup для 7–8 (предложение)
-- $h = a\,t + b\,u + \text{noise}$, где $y$ зависит от $a$; на **train** $b$ коррелирует с $y$ (shortcut), на **test** нет.
-- Угол между $t$ и $u$: параметр (0°…90°). Хорошая картинка: accuracy vs угол для naive / task-orthogonal.
+\* Для ASVspoof 2021 DF у авторов неоднозначно указано значение baseline. Здесь использовано первое число из соответствующей ячейки. Macro EER я вычислил самостоятельно
+![[Pasted image 20261223005233.png]]
 
-### Results
-<!-- ![[Experiments/figures/...png]] -->
+**Вывод:** итоговый WSP-детектор существенно превосходит baseline. После компрессии качество немного ухудшается, но по-прежнему значительно превосходит исходную модель.
 
-### Takeaways для доклада
--
 
----
+## **1.2. Сравнение с другими опубликованными методами (EER ↓)**
 
-## Optional — audio experiment (speaker ID)
-**Только если останется время** (или после переноса на 22 Dec). Цель: не обязательно улучшить EER, а проверить, **переносится ли идея** AudioWSP на speaker ID и потенциально на diarization. → [[Research Questions#Q10 — Transferability|Q10]]
+Здесь сравниваем полную WSP-модель не с собственным baseline, а с лучшими результатами, приведёнными авторами для соответствующих датасетов.
 
-### Protocol
-1. [ ] 100–200 записей с speaker labels. Датасет: ______
-2. [ ] Split: **calibration** (для nuisance subspace) ⟂ **evaluation**, без пересечения по файлам. Пересечение по спикерам: решить и записать.
-3. [ ] Аугментация: telephone filter 300–3400 Hz + resample 8 kHz (→ 16 kHz обратно для модели)
-4. [ ] Speaker embeddings: модель ______ (ECAPA / WavLM-SV / pyannote embedding), слой ______
-5. [ ] $\Delta e_i = e_{\text{tel}}(x_i) - e_{\text{clean}}(x_i)$ **только на calibration**
-6. [ ] SVD → top-k nuisance directions; график explained variance
-7. [ ] Удаление: naive vs task-orthogonal (task basis = ? напр. LDA-направления по спикерам на calibration)
-8. [ ] Метрики: intra- / inter-speaker cosine similarity (clean–clean, clean–tel, tel–tel); EER до/после
-9. [ ] Абляция по $k$
+|Датасет|Сторонний метод|Его EER|WSP Full|
+|---|---|---|---|
+|ASVspoof 2019 LA|LaST-Net|**0.09%**|0.12%|
+|ASVspoof 2021 LA|XLS-R Conformer|**0.69%**|1.42%|
+|ASVspoof 2021 DF|VeriSpoof-Base|**0.97%**|1.98%|
+|In-The-Wild|UTCN-XLSR2B|**0.37%**|2.51%|
+|DECRO|Spectra-AASIST|**0.17%**|1.30%|
+|ASVspoof 5|VELMA-2|**0.38%**|5.73%|
+|DFADD|VeriSpoof-Base|**0.00%**|0.27%|
+|TIMIT-TTS Clean|Standard MoE|0.93%|**0.01%**|
+|TIMIT-TTS DTW + Aug|XLS-R 2B + LogReg|3.60%|**1.85%**|
+|Fake-or-Real|VeriSpoof-Plus|**0.09%**|3.13%|
+|MLAAD|AASIST Voiced/Unvoiced|**5.82%**|6.84%|
+|DiffSSD|Wiener-Hopf 2D CNN|**2.95%**|8.92%|
 
-> [!warning] Не использовать evaluation-примеры для вычисления nuisance subspace.
+Остальные датасеты не имеют сопоставимого стороннего EER в таблице авторов.
 
-### Results table
-| Condition | k | Intra cos | Inter cos | EER clean–tel | EER tel–tel |
-|---|---|---|---|---|---|
-| Baseline | – | | | | |
-| Naive removal | | | | | |
-| Task-orthogonal | | | | | |
+**Вывод:** несмотря на существенное улучшение относительно собственного baseline, WSP-детектор преимущественно **уступает приведённым SOTA-методам.**
 
-### Interpretation
-- Работает / не работает, почему:
-- Что это говорит о diarization (mixed-channel meetings)?
+При этом сравнение не полностью равноправное: некоторые сторонние модели обучались на соответствующих датасетах, а WSP-модель их не использовала для калибровки.
+
+## **1.3. Эффективность компрессии — Block 5**
+
+| Характеристика    | Полная модель | Сжатая модель |
+| ----------------- | ------------- | ------------- |
+| Параметры         | 318M          | 86.8M         |
+| Macro EER         | 2.54%         | 2.88%         |
+| Compression ratio | 1×            | 3.66×         |
+![[Pasted image 20261223005348.png]]
+
+Количество параметров сокращается на **72.7%**, а Macro EER увеличивается на 0.34 процентного пункта.
+
+Это достаточно хороший результат компрессии. Однако для доказательства преимущества именно Transition-Preserving SVD здесь не хватает сравнения с другими методами компрессии при аналогичном количестве параметров.
+
+# **2. ASR Robustness — Blocks 2B, 3, 4**
+
+**Внимание: здесь рассматривается Nemotron, а не финальная Ishiki-ASR из Block 6.**
+
+Авторы оценивают устойчивость к четырём видам аудиоискажений:
+- White noise;
+- Babble noise;
+- Reverberation;
+- телефонная фильтрация.
+### **Сравнение методов**
+
+|Конфигурация Nemotron|Clean WER ↓|Noisy WER ↓|
+|---|---|---|
+|Baseline|2.688%|8.092%|
+|Standard Ridge|2.695%|7.810%|
+|AdamW (15 эпох)|2.692%|7.907%|
+|GEVD-96 + Deep-Stack OFP|2.695%|7.062%|
+|Deep-Stack OFP|2.705%|6.955%|
+|**Broadband-Gated Deep-Stack OFP**|**2.688%**|**6.873%**|
+![[Pasted image 20261223005443.png]]
+Здесь я использую точные значения из [JSON результатов](https://github.com/ishikilabsinc/audiowsp/blob/main/benchmarks/nemotron_locked_test_deep_stack_results.json?utm_source=chatgpt.com), а не округлённые значения итоговой таблицы.
+
+**Вывод:** авторам удаётся уменьшить WER на зашумлённых данных примерно на 15%, практически не изменяя качество на чистых данных.
+
+Это итоговое сравнение методов повышения устойчивости, рассмотренных в Blocks 2B–4.
+
+# **3. Итоговая ASR-система — Block 6**
+
+### **Какие модели сравниваются?**
+
+|Модель|Параметры|Описание|
+|---|---|---|
+|Nemotron-3.5|33.7B|Большая ASR-модель|
+|Orthogonal 2B Soup|2.04B|Ортогональное объединение двух Qwen3-ASR|
+|Ishiki-ASR-1.0|13.31B|Ансамбль семи ASR-моделей с маршрутизатором|
+## **3.1. Сравнение с baseline (WER ↓)**
+
+|Датасет|Nemotron|Ishiki-ASR|
+|---|---|---|
+|URGENT 2024 Noisy|10.98%|**8.02%**|
+|AMI|7.81%|**6.12%**|
+|LibriSpeech Other|2.66%|**1.82%**|
+|Monsoon|3.65%|**2.79%**|
+|URGENT 2024 Clean|4.39%|**3.84%**|
+|Earnings22|5.27%|**4.38%**|
+|GigaSpeech|7.26%|**6.67%**|
+|VoxPopuli|1.89%|**1.45%**|
+|LibriSpeech Clean|1.10%|**0.89%**|
+|SPGISpeech|1.92%|**1.55%**|
+|**Mean WER**|**4.69%**|**3.75%**|
+
+Ishiki-ASR превосходит Nemotron на всех десяти датасетах.
+
+## **3.2. Сравнение со сторонними ASR-моделями**
+
+| Модель             | Тип                 | Mean WER ↓ |
+| ------------------ | ------------------- | ---------- |
+| Nemotron-3.5       | Open                | 4.69%      |
+| Musci-Qwen         | Open                | 4.40%      |
+| Orthogonal 2B Soup | Open, авторская     | 4.34%      |
+| **Ishiki-ASR-1.0** | **Open, авторская** | **3.75%**  |
+| Zoom Scribe v2.1   | Proprietary         | **3.68%**  |
+![[Pasted image 20261223005521.png]]
+По заявленным авторами результатам Ishiki-ASR превосходит предыдущие открытые модели и приближается к проприетарной Zoom Scribe.
+
+## **3.3. Пропускная способность Ishiki-ASR**
+
+|Датасет|RTFx ↑|
+|---|---|
+|LibriSpeech Clean|391.2×|
+|SPGISpeech|327.1×|
+|LibriSpeech Other|309.3×|
+|Monsoon|298.5×|
+|GigaSpeech|290.1×|
+|URGENT Clean|265.1×|
+|VoxPopuli|233.4×|
+|URGENT Noisy|216.2×|
+|AMI|203.1×|
+|Earnings22|153.7×|
+|**Corpus RTFx**|**302.3×**|
+
+Здесь представлена только скорость итоговой системы. Сопоставимого измерения скорости baseline в этой таблице нет.
+
+# **Общий итог экспериментов AudioWSP**
+
+|Задача|Основной результат|Блоки|
+|---|---|---|
+|Улучшение детекции дипфейков|Macro EER 9.85% → 2.54%*|2A, 3, 4|
+|Компрессия детектора|318M → 86.8M, EER 2.54% → 2.88%|5|
+|Повышение устойчивости ASR|Noisy WER 8.09% → 6.87%|2B, 3, 4|
+|Ортогональное объединение весов|Заявленные 4.34% Mean WER|6|
+|Итоговая ASR-система|3.75% Mean WER, 302.3× RTFx|6|
+
+\* С оговоркой относительно неоднозначного baseline ASVspoof 2021 DF.
