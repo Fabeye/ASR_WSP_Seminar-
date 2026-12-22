@@ -4,47 +4,49 @@
     "type": "split",
     "children": [
       {
-        "id": "0326996c8fd31ae0",
+        "id": "4712a958a2f51f00",
         "type": "tabs",
         "children": [
           {
-            "id": "12912d2add8a5b9d",
+            "id": "7381fa7ad74d7e55",
             "type": "leaf",
             "state": {
               "type": "image",
               "state": {
-                "file": "Images/Pasted image 20261208222837.png"
+                "file": "Images/Pasted image 20261217015128.png"
               },
               "icon": "lucide-image",
-              "title": "Pasted image 20261208222837"
+              "title": "Pasted image 20261217015128"
             }
           },
           {
-            "id": "4dd6ce6836fb64f5",
+            "id": "05fe379d28a0a85a",
             "type": "leaf",
             "state": {
               "type": "image",
               "state": {
-                "file": "Images/Pasted image 20261210130523.png"
+                "file": "Images/Pasted image 20261217004616.png"
               },
               "icon": "lucide-image",
-              "title": "Pasted image 20261210130523"
+              "title": "Pasted image 20261217004616"
             }
           },
           {
-            "id": "2e1593b1531dd331",
+            "id": "a18deff738de308e",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Images/Pasted image 20261213204948.png"
+                "file": "AudioWSP/AudioWSP — Weight Surgery.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261213204948"
+              "icon": "lucide-file",
+              "title": "AudioWSP — Weight Surgery"
             }
           },
           {
-            "id": "f8472cac97563d04",
+            "id": "0140b362330a8c05",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -55,6 +57,18 @@
               },
               "icon": "lucide-file",
               "title": "AudioWSP — Main Paper"
+            }
+          },
+          {
+            "id": "2822c9d347941b18",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20261222030021.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261222030021"
             }
           }
         ],
@@ -120,7 +134,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 241.5
+    "width": 260.16668701171875
   },
   "right": {
     "id": "840e99638d41dd22",
@@ -136,6 +150,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Weight-Space Programming — MOC.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -154,6 +169,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Weight-Space Programming — MOC.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -196,6 +212,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Weight-Space Programming — MOC.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -214,13 +231,13 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1796637308930-5wb2fs0",
-                      "conversationId": "conv-1796637323296-lo6mu7krp"
+                      "tabId": "tab-1796748648375-ao2b6jg",
+                      "conversationId": "conv-1796748649874-jyej6nqp3"
                     }
                   ],
-                  "activeTabId": "tab-1796637308930-5wb2fs0",
+                  "activeTabId": "tab-1796748648375-ao2b6jg",
                   "expandedTitleTabIds": [
-                    "tab-1796637308930-5wb2fs0"
+                    "tab-1796748648375-ao2b6jg"
                   ]
                 }
               },
@@ -243,7 +260,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 311.5
+    "width": 240.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -258,53 +275,52 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f8472cac97563d04",
+  "active": "0140b362330a8c05",
   "lastOpenFiles": [
-    "Pasted image 20261222191914.png",
-    "Pasted image 20261222190339.png",
+    "Images/Pasted image 20261222221445.png",
     "AudioWSP/AudioWSP — Main Paper.md",
+    "Images/Pasted image 20261222221250.png",
+    "Images/Pasted image 20261222215449.png",
+    "Images/Pasted image 20261222214639.png",
+    "Images/Pasted image 20261222214131.png",
+    "Images/Pasted image 20261222214104.png",
+    "Weight-Space Programming — MOC.md",
+    "My Tears.md",
+    "Images/Pasted image 20261222191914.png",
+    "Images/Pasted image 20261222190339.png",
     "Images/Pasted image 20261222183030.png",
     "Images/Pasted image 20261222175718.png",
-    "Images/Pasted image 20261222170935.png",
-    "Images/Pasted image 20261222170209.png",
-    "Images/Pasted image 20261222163317.png",
-    "Images/Pasted image 20261222152020.png",
-    "AudioWSP/AudioWSP — Critical Analysis.md",
-    "Images/Pasted image 20261222151751.png",
-    "Images/Pasted image 20261222143741.png",
-    "Images/Pasted image 20261222142624.png",
+    "AudioWSP/AudioWSP — Weight Surgery.md",
+    "Math/PCA and SVD.md",
     "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md",
+    "Math/Least Squares and Constrained Optimization.md",
+    "AudioWSP/AudioWSP — Critical Analysis.md",
     "Planning/Reading Queue.md",
-    "My Tears.md",
-    "WSP Foundations/Sparks of Weight-Space Programming.md",
-    "WSP Foundations/Why stuck reasoning is a vector.md",
-    "WSP Foundations/Logical and algorithmic operations as mathematical operations.md",
-    "WSP Foundations/WSP Interlude about Induciton Head preventing copying.md",
     "WSP Foundations/SVD Likbez.md",
     "WSP Foundations/SVD Interpretation on weight space.md",
+    "WSP Foundations/WSP Replications and Limitations.md",
+    "WSP Foundations/Sparks of Weight-Space Programming.md",
+    "WSP Foundations/Why stuck reasoning is a vector.md",
+    "WSP Foundations/WSP Interlude about Induciton Head preventing copying.md",
+    "WSP Foundations/Logical and algorithmic operations as mathematical operations.md",
     "WSP Foundations/Historical Foundations of Weight-Space Programming.md",
     "Images",
+    "Planning/Seminar Preparation Tracker.md.tmp.20044.3cffd3fc46b1",
+    "Planning/Seminar Preparation Tracker.md.tmp.20044.44c80b4edbab",
+    "Planning/Seminar Preparation Tracker.md.tmp.20044.716cc440cc32",
+    "Weight-Space Programming — MOC.md.tmp.20044.c7fe36b738cb",
+    "Planning/Research Backlog.md.tmp.20044.2a428a156fad",
+    "Planning/Seminar Outline.md.tmp.20044.953fef032127",
+    "Planning/Seminar Outline.md.tmp.20044.a71f610879a6",
+    "Planning/Seminar Outline.md.tmp.20044.14488b814d70",
+    "WSP Foundations/Research Questions.md.tmp.20044.14b216ecf9cd",
     "Planning/Research Backlog.md",
     "Planning/Seminar Outline.md",
-    "README.md",
-    "Weight-Space Programming — MOC.md",
-    "Planning/sedcAPTpW",
-    "Planning/sedBJwFJh",
-    "Planning/Seminar Outline.md.tmp.750066.a5a00131e137",
     "Experiments/Practical Experiments.md",
-    "Experiments/Practical Experiments.md.tmp.750066.670a224d14dd",
-    "AudioWSP/AudioWSP — Critical Analysis.md.tmp.750066.71f007701811",
-    "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md.tmp.750066.0108c55f1299",
-    "Math/sedyv9TzW",
-    "AudioWSP/AudioWSP — Weight Surgery.md",
-    "AudioWSP/AudioWSP — Weight Surgery.md.tmp.750066.72815c9516f6",
-    "AudioWSP/AudioWSP — Main Paper.md.tmp.750066.14b9ce1d6ae2",
     "Math/Generalized Eigenvalue Decomposition.md",
-    "Math/Least Squares and Constrained Optimization.md",
     "Math/Orthogonal Projections and Subspaces.md",
-    "Math/PCA and SVD.md",
     "WSP Foundations/Research Questions.md",
-    "WSP Foundations/WSP Replications and Limitations.md",
+    "README.md",
     "Planning/Seminar Preparation Tracker.md"
   ]
 }
