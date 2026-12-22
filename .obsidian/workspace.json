@@ -47,12 +47,14 @@
             "id": "f8472cac97563d04",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Images/Pasted image 20261222152020.png"
+                "file": "AudioWSP/AudioWSP — Main Paper.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261222152020"
+              "icon": "lucide-file",
+              "title": "AudioWSP — Main Paper"
             }
           }
         ],
@@ -258,9 +260,9 @@
   },
   "active": "f8472cac97563d04",
   "lastOpenFiles": [
+    "Images/Pasted image 20261222152020.png",
     "AudioWSP/AudioWSP — Main Paper.md",
     "AudioWSP/AudioWSP — Critical Analysis.md",
-    "Images/Pasted image 20261222152020.png",
     "Images/Pasted image 20261222151751.png",
     "Images/Pasted image 20261222143741.png",
     "Images/Pasted image 20261222142624.png",
