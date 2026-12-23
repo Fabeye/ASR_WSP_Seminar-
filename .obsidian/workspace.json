@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md",
+                "file": "AudioWSP/AudioWSP — Main Paper.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AudioWSP — One-Forward-Pass Optimizer"
+              "title": "AudioWSP — Main Paper"
             }
           }
         ]
@@ -226,6 +226,7 @@
   },
   "active": "6561b022e96bc7cf",
   "lastOpenFiles": [
+    "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md",
     "AudioWSP/AudioWSP — Main Paper.md",
     "AudioWSP/AudioWSP — Weight Surgery.md",
     "Images/Pasted image 20261222223345.png",
@@ -242,7 +243,6 @@
     "Weight-Space Programming — MOC.md",
     "My Tears.md",
     "Math/PCA and SVD.md",
-    "AudioWSP/AudioWSP — One-Forward-Pass Optimizer.md",
     "Math/Least Squares and Constrained Optimization.md",
     "AudioWSP/AudioWSP — Critical Analysis.md",
     "Planning/Reading Queue.md",
